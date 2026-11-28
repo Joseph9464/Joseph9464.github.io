@@ -6,7 +6,7 @@ subtitle: MSc in Applied Mathematics | University of Limoges
 
 profile:
   align: right
-  image: prof_pic.png
+  image: prof_pic.png.png
   image_circular: false
   more_info: >
     <p>University of Limoges</p>
