@@ -1,11 +1,12 @@
+
 ---
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Research and engineering projects in mathematical optimization, operations research and artificial intelligence.
 nav: true
-nav_order: 3
-display_categories: [work, fun]
+nav_order: 2
+display_categories: [research]
 horizontal: false
 ---
 
