@@ -1,4 +1,3 @@
-
 ---
 layout: page
 title: Large-Scale Optimization for Machine Learning
