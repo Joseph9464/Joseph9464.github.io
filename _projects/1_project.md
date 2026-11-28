@@ -1,4 +1,3 @@
-
 ---
 layout: page
 title: Robust Multi-Period Resource Allocation
