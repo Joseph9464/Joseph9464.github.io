@@ -1,3 +1,4 @@
+
 ---
 layout: about
 title: about
@@ -6,7 +7,7 @@ subtitle: MSc in Applied Mathematics | University of Limoges
 
 profile:
   align: right
-  image: prof_pic.png.png
+  image: joseph_portrait.jpg
   image_circular: false
   more_info: >
     <p>University of Limoges</p>
