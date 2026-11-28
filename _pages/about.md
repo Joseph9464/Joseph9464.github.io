@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: MSc in Applied Mathematics | University of Limoges
 
@@ -13,7 +13,7 @@ profile:
     <p>Limoges, France</p>
 
 selected_papers: false
-social: true
+social: false
 
 announcements:
   enabled: false
@@ -22,40 +22,18 @@ latest_posts:
   enabled: false
 ---
 
-I am a Master's student in Applied Mathematics at the
-University of Limoges, specializing in Optimization
-for Data Science (ACSYON).
+## Mathematical Optimization & Operations Research
 
-My interests lie at the intersection of mathematical
-optimization, operations research, machine learning
-and artificial intelligence.
+I am a second-year MSc student in Applied Mathematics at the University of Limoges, in the ACSYON track (Optimization for Data Science). My research interests include numerical optimization, robust and stochastic decision-making, and machine learning for constrained problems.
 
-I am particularly interested in developing rigorous
-mathematical models and efficient numerical algorithms
-for complex decision-making and learning problems.
+I am seeking a **six-month research or engineering internship starting in February 2027**. My long-term goal is to pursue a PhD in applied mathematics.
 
-### Research interests
+<p class="research-links">
+  <a href="https://github.com/Joseph9464">GitHub</a>
+  <a href="https://www.linkedin.com/in/obaf%C3%A8mi-joseph-allagbe-55228328b/">LinkedIn</a>
+  <a href="{{ '/cv/' | relative_url }}">CV</a>
+</p>
 
-- Convex and Nonlinear Optimization
-- Operations Research and Combinatorial Optimization
-- Large-Scale Numerical Optimization
-- Robust and Stochastic Optimization
-- Reinforcement Learning
-- Machine Learning and Artificial Intelligence
+<h2 class="research-heading">Selected Research Projects</h2>
 
-### Selected projects
-
-- [Robust Multi-Period Resource Allocation](https://github.com/Joseph9464/robust-resource-allocation)
-- [Large-Scale Optimization Algorithms for Machine Learning](https://github.com/Joseph9464/large-scale-optimization-ml)
-- [SmartRoute AI — Intelligent Logistics Optimization](https://github.com/Joseph9464/smartroute-ai)
-
-### Research objectives
-
-My long-term goal is to pursue a PhD in Applied
-Mathematics, focusing on mathematical optimization
-for artificial intelligence and decision-making.
-
-I am currently seeking a six-month research or
-engineering internship starting in February 2027.
-
-[GitHub](https://github.com/Joseph9464)
+{% include_relative _portfolio_cards.html %}

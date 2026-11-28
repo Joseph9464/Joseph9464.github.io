@@ -1,0 +1,14 @@
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}" />
+<div class="research-grid">
+  {% assign portfolio_projects = site.projects | sort: 'importance' %} {% for project in portfolio_projects %}
+  <article class="research-card">
+    <a href="{{ project.url | relative_url }}">
+      <img src="{{ project.img | relative_url }}" alt="" width="630" height="350" loading="lazy" />
+      <div class="research-card-copy">
+        <h3>{{ project.short_title | escape }}</h3>
+        <p>{{ project.field | escape }}</p>
+      </div>
+    </a>
+  </article>
+  {% endfor %}
+</div>
