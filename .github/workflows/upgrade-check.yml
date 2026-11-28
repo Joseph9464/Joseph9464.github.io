@@ -6,6 +6,7 @@ on:
       - master
       - main
       - v1.0-dev
+      - fix/ci-workflows
     paths:
       - "_config.yml"
       - "_data/**"
@@ -44,7 +45,7 @@ jobs:
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          ruby-version: "3.3"
           bundler-cache: true
 
       - name: Run upgrade audit 🧪
