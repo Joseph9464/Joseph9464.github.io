@@ -40,31 +40,19 @@ jobs:
           npx --yes purgecss -c purgecss.config.js
           python test/portfolio_smoke.py _site
 
-      - name: Setup matching Chrome and ChromeDriver
+      - name: Set up Chromium
         id: chrome
         uses: browser-actions/setup-chrome@v1
         with:
           chrome-version: stable
-          install-chromedriver: true
 
       - name: Run axe
         env:
-          PAGE_PATH: ${{ inputs.url }}
           CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
-          DRIVER_PATH: ${{ steps.chrome.outputs.chromedriver-path }}
+          PAGE_PATH: ${{ inputs.url }}
         run: |
           python -m http.server 8080 --bind 127.0.0.1 --directory _site &
-          trap 'kill "$!"' EXIT
-          base=http://127.0.0.1:8080
-          curl -fsS --retry 10 --retry-connrefused --retry-delay 1 "$base/" >/dev/null
-          paths=("" "projects/" "cv/" "contact/" "projects/robust-resource-allocation/" "projects/large-scale-optimization/" "projects/smartroute-ai/")
-          if [ -n "$PAGE_PATH" ]; then
-            paths=("${PAGE_PATH#/}")
-          fi
-          urls=()
-          for path in "${paths[@]}"; do
-            url="$base/$path"
-            curl -fsS "$url" >/dev/null
-            urls+=("$url")
-          done
-          npx --yes --package=@axe-core/cli axe "${urls[@]}" --chrome-path "$CHROME_PATH" --chromedriver-path "$DRIVER_PATH" --tags wcag2a,wcag2aa,wcag21aa --exit
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          curl -fsS --retry 10 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/ >/dev/null
+          node test/portfolio_accessibility.js
