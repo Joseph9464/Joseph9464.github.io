@@ -1,81 +1,87 @@
+
 ---
 layout: page
-title: project 2
-description: a project with a background image and giscus comments
-img: assets/img/3.jpg
+title: Large-Scale Optimization for Machine Learning
+description: Numerical optimization, convergence analysis and scientific computing for machine learning.
 importance: 2
-category: work
-giscus_comments: true
+category: research
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+## Overview
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+This research-oriented project investigates modern
+numerical optimization algorithms for convex,
+strongly convex, nonsmooth and stochastic
+machine learning problems.
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+## Research objectives
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
-</div>
+- Implement advanced numerical optimization algorithms.
+- Study theoretical and empirical convergence properties.
+- Analyze the influence of conditioning.
+- Evaluate computational efficiency and scalability.
+- Connect mathematical optimization with machine learning.
 
-You can also put regular text between your rows of images.
-Say you wanted to write a little bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
+## Methodology
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
+### First-order and accelerated methods
 
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
+- Gradient Descent
+- Heavy Ball
+- Nesterov Accelerated Gradient
+- Triple Momentum Method
 
-{% raw %}
+### Proximal and splitting methods
 
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
+- ISTA and FISTA
+- Douglas-Rachford
+- ADMM
 
-{% endraw %}
+### Quasi-Newton methods
+
+- BFGS
+- L-BFGS
+
+### Stochastic optimization
+
+- SGD and Mini-batch SGD
+- Momentum SGD
+- SVRG
+- Adam
+
+## Applications
+
+- Strongly convex quadratic optimization
+- Ridge regression
+- LASSO regression
+- Regularized logistic regression
+- Image reconstruction
+
+## Experimental results
+
+- Scalability experiments with up to 100,000 variables.
+- Comparison of convergence under different conditioning levels.
+- Numerical validation using reference solutions.
+- LASSO optimality residuals below 4e-9 in median across four methods.
+- Experiments on synthetic and public datasets.
+- Automated testing and reproducible benchmarks.
+
+## Technologies
+
+Python, NumPy, SciPy, CVXPY, Scikit-learn,
+Matplotlib, Pytest, GitHub Actions and LaTeX.
+
+## Research materials
+
+- [GitHub Repository](https://github.com/Joseph9464/large-scale-optimization-ml)
+- [Scientific Report](https://github.com/Joseph9464/large-scale-optimization-ml/blob/main/docs/report.pdf)
+- [Mathematical Foundations](https://github.com/Joseph9464/large-scale-optimization-ml/blob/main/docs/mathematical_foundations.md)
+- [Numerical Experiments](https://github.com/Joseph9464/large-scale-optimization-ml/tree/main/results)
+
+## Limitations and future research
+
+Future directions include broader large-scale benchmarks,
+nonconvex optimization and deep learning applications.
+
+External verification of the Triple Momentum implementation
+against the original paper remains a validation objective.
