@@ -20,8 +20,13 @@
   text-decoration: none;
 }
 
+html[data-theme="dark"] .research-grid {
+  --portfolio-accent: #b0cff5;
+}
+
 .research-card a:hover h3,
 .research-card a:focus-visible h3 {
+  color: var(--portfolio-accent, #204777);
   text-decoration: underline;
 }
 
