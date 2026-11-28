@@ -5,6 +5,7 @@ on:
     branches:
       - master
       - main
+      - feat/academic-portfolio
     paths:
       - "assets/**"
       - "**.bib"
@@ -67,7 +68,7 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v7
-      
+
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
@@ -103,8 +104,10 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      - name: Verify generated portfolio
+        run: python3 test/portfolio_smoke.py _site
       - name: Deploy 🚀
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: _site
