@@ -13,7 +13,7 @@ profile:
     <p>Limoges, France</p>
 
 selected_papers: false
-social: true
+social: false
 
 announcements:
   enabled: false
@@ -28,6 +28,12 @@ I am a second-year MSc student in Applied Mathematics at the University of Limog
 
 I am seeking a **six-month research or engineering internship starting in February 2027**. My long-term goal is to pursue a PhD in applied mathematics.
 
-## Selected Research Projects
+<p class="research-links">
+  <a href="https://github.com/Joseph9464">GitHub</a>
+  <a href="https://www.linkedin.com/in/obaf%C3%A8mi-joseph-allagbe-55228328b/">LinkedIn</a>
+  <a href="{{ '/cv/' | relative_url }}">CV</a>
+</p>
+
+<h2 class="research-heading">Selected Research Projects</h2>
 
 {% include_relative _portfolio_cards.html %}

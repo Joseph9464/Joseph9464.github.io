@@ -73,3 +73,38 @@ html[data-theme="dark"] .research-grid {
     grid-template-columns: 1fr;
   }
 }
+
+html:has(.research-grid) {
+  --global-theme-color: #245487;
+  --global-hover-color: #204777;
+}
+
+html[data-theme="dark"]:has(.research-grid) {
+  --global-theme-color: #b0cff5;
+  --global-hover-color: #d6e7ff;
+}
+
+.research-heading {
+  clear: both;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--global-divider-color, #d9e0e8);
+  font-size: 1.35rem;
+  font-weight: 650;
+}
+
+.research-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0.75rem 0 2rem;
+}
+
+html:has(.research-grid) #light-toggle i {
+  display: none;
+}
+
+html:has(.research-grid) #light-toggle::before {
+  content: "◐";
+  color: var(--global-theme-color);
+  font-size: 1.2rem;
+}
